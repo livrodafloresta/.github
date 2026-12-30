@@ -2,7 +2,7 @@
 
 The Santo Daime hinário app: hinos and hinários, offline on your phone. Free, and it will remain free.
 
-[Website](https://www.livrodafloresta.com/en/) · [App Store](https://apps.apple.com/app/livro-da-floresta/id6759486308) · [Google Play](https://play.google.com/store/apps/details?id=com.livrodafloresta.app)
+[Website](https://www.livrodafloresta.com/en/) · [Apple App Store](https://apps.apple.com/app/livro-da-floresta/id6759486308) · [Google Play Store](https://play.google.com/store/apps/details?id=com.livrodafloresta.app)
 
 ## Open source
 
